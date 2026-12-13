@@ -8,6 +8,15 @@ ESP32-S3 firmware for Team Karting Manipal's electric kart data-acquisition prot
 | [Receiver](Receiver/) | LoRa ground receiver with serial diagnostics |
 | [Display](Display/) | ESP-NOW dashboard sketch; the original dashboard/LCD files are not included |
 
+## Dashboard and design references
+
+![Powered-on kart dashboard showing demo readings](docs/media/dashboard-demo.jpg)
+
+*Dashboard bench demo. The display is in demo mode; the values shown are not a track log.*
+
+- [DAQ wiring schematic](docs/media/daq-wiring-schematic.jpg)
+- [Full kart electrical system flowchart](docs/media/kart-system-flowchart.jpg), including the DAQ in the wider powertrain and electrical system.
+
 ## How the data moves
 
 ![Signal flow: Hall, IMU and CAN BMS inputs feed the ESP32-S3, which logs to microSD and sends data over LoRa and ESP-NOW](docs/daq-v2-signal-flow.svg)
