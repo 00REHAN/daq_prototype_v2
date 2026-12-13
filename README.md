@@ -8,6 +8,12 @@ ESP32-S3 firmware for Team Karting Manipal's electric kart data-acquisition prot
 | [Receiver](Receiver/) | LoRa ground receiver with serial diagnostics |
 | [Display](Display/) | ESP-NOW dashboard sketch; the original dashboard/LCD files are not included |
 
+## How the data moves
+
+![Signal flow: Hall, IMU and CAN BMS inputs feed the ESP32-S3, which logs to microSD and sends data over LoRa and ESP-NOW](docs/daq-v2-signal-flow.svg)
+
+For the earlier build, see [DAQ Prototype v1](https://github.com/00REHAN/GOKART-DAQ-PROT1).
+
 ## Hardware photo gallery
 
 Sourced reference images, not photos of the assembled kart. Where the ZIP doesn’t identify an exact model, the photo is labeled as an example. The MPU-6050 and MPU-6500 are alternatives, not two required sensors.
