@@ -14,8 +14,13 @@ ESP32-S3 firmware for Team Karting Manipal's electric kart data-acquisition prot
 
 *Dashboard bench demo. The display is in demo mode; the values shown are not a track log.*
 
-- [DAQ wiring schematic](docs/media/daq-wiring-schematic.jpg)
-- [Full kart electrical system flowchart](docs/media/kart-system-flowchart.jpg), including the DAQ in the wider powertrain and electrical system.
+### DAQ wiring schematic
+
+[![DAQ wiring schematic](docs/media/daq-wiring-schematic.jpg)](docs/media/daq-wiring-schematic.jpg)
+
+### Kart electrical system flowchart
+
+[![Kart electrical system flowchart showing how the DAQ connects to the wider powertrain and electrical system](docs/media/kart-system-flowchart.jpg)](docs/media/kart-system-flowchart.jpg)
 
 ## How the data moves
 
