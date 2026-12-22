@@ -48,3 +48,4 @@ The original notes report host-side C++ tests, not an ESP32 build or physical-bo
 
 - Mohammed Rehan Saleem ([@00REHAN](https://github.com/00REHAN))
 - Arnav Nagar ([@arnav-nagar](https://github.com/arnav-nagar))
+- Mattupalli Santosha Sai Akshit ([@akshitmattupalli](https://github.com/akshitmattupalli))
