@@ -43,3 +43,8 @@ Sourced reference images, not photos of the assembled kart. Where the ZIP doesnâ
 Open each `.ino` from its own folder in Arduino IDE with the ESP32 Arduino core. Use the matching v2 transmitter and receiver together. See [the original setup notes](READ_ME.txt) for dependencies, wiring, calibration, and logging behavior, and [the CSV header](CSV_HEADER.txt) for the log fields.
 
 The original notes report host-side C++ tests, not an ESP32 build or physical-board test.
+
+## Credits
+
+- Mohammed Rehan Saleem ([@00REHAN](https://github.com/00REHAN))
+- Arnav Nagar ([@arnav-nagar](https://github.com/arnav-nagar))
